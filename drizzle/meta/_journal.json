@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1775329074747,
+      "tag": "0000_icy_night_thrasher",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1775329232976,
+      "tag": "0001_pale_the_santerians",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1775422352981,
+      "tag": "0002_curved_slipstream",
+      "breakpoints": true
+    }
+  ]
+}
